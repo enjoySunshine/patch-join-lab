@@ -1,0 +1,15 @@
+{
+  "name": "patch-join-lab",
+  "version": "1.0.0",
+  "description": "Join overlapping patches into one outline",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/flatten": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "polyclip-ts": "0.16.8"
+  }
+}
